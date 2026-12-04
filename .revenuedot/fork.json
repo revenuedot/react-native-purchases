@@ -2,7 +2,7 @@
   "note": "Fork of RevenueCat's MIT SDK, maintained by RevenueDot, not affiliated with RevenueCat.",
   "pipeline": "https://github.com/revenuedot/revenuedot/tree/main/scripts/forks",
   "rules": "scripts/forks/rules/react-native-purchases.json",
-  "rulesSha256": "8a674e0fe59860f23e9816f89fa7879cf3a5d30c20b8ca25fb29fb0916503a22",
+  "rulesSha256": "361f0533b9635d326f91f68ca9d3ec48ff228f7525abf023809e50b0305e9a71",
   "upstream": {
     "repo": "https://github.com/RevenueCat/react-native-purchases",
     "mergeBase": "2550814232b952ee9f5dbb7aaaf0c63b14c68bbe"
